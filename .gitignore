@@ -1,0 +1,22 @@
+# ambiente virtual
+.venv/
+venv/
+
+# cache e arquivos temporários do python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# gráficos gerados pelo pipeline
+figures/*.png
+
+# modelos treinados
+models/*.joblib
+
+# relatórios gerados pelo pipeline
+reports/descriptive_statistics.csv
+reports/feature_importance.csv
+reports/model_metrics.csv
+reports/model_metrics.json
+reports/training_summary.json
+
